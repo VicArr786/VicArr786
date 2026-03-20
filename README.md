@@ -75,5 +75,8 @@ Personal web project
 🔗 https://thevisionfrog.com
 
 ---
+🧠 OpenCTI Threat Intelligence Project
+
+Designed and implemented a cyber threat intelligence analysis using OpenCTI, leveraging MITRE ATT&CK to model adversary TTPs and relationships between threat actor groups. Built and analyzed graph-based datasets to identify overlaps in behavior, enabling clustering of actors based on shared techniques. The project emphasizes data-driven intelligence, graph analysis, and the translation of raw technical indicators into structured, actionable insights.
 
 
